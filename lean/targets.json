@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010431-AA3B-ErdosHajnalOmegaTwoPartitionWithTransfiniteOrdinalPower",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6072b12abeb63df489b5011db83d7b8ab75e85012075486892d6ef02a5f50a88",
+      "source": {
+        "revision": "12eb702f2c11751a503c40171c5b8d98a3778755",
+        "path": "README.md",
+        "sha256": "6b3c4941727815def42f7267797640e5de6b1c643169788c24acfbb839a7c5ab",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Erdős Problems 1172, main statement, third displayed relation under GCH. The problem index lists item 7.87 of the 1999 conference booklet.",
+        "prior_credit": "Erdős and Hajnal discuss a more general asymmetric partition relation in the final paragraph of printed page 272 of their 1974 paper. Printed page 273 recalls their symmetric result with finite tails. Erdős 与 Hajnal 在 1974 年论文印刷页 272 末段讨论了更一般的非对称分拆关系，并在印刷页 273 回顾了有限尾部的对称结果。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Assume GCH. Does the following partition relation hold?\n\n$$\\omega_2\\to (\\omega_1^{\\omega+2}+2, \\omega_1+2)^2$$\n\nThe relation $\\alpha\\to(\\beta,\\gamma)^2$ says that every coloring of the two-element subsets of $\\alpha$ with colors zero and one has either a subset of order type $\\beta$ whose pairs all have color zero or a subset of order type $\\gamma$ whose pairs all have color one. Each subset has the inherited order from $\\alpha$.",
+          "title": "Erdős–Hajnal partition relation for omega two with a transfinite ordinal power",
+          "value": "The target fixes the transfinite ordinal power and both final ordinal additions in the two-color question."
+        },
+        "zh": {
+          "statement": "假设 GCH。下列分拆关系是否成立？\n\n$$\\omega_2\\to (\\omega_1^{\\omega+2}+2, \\omega_1+2)^2$$\n\n分拆关系 $\\alpha\\to(\\beta,\\gamma)^2$ 表示，对 $\\alpha$ 的所有二元子集用零和一两种颜色染色后，总有一个阶型为 $\\beta$ 且所有二元子集均为零色的子集，或一个阶型为 $\\gamma$ 且所有二元子集均为一色的子集。各子集使用从 $\\alpha$ 继承的顺序。",
+          "title": "第二不可数始序数到含超限序数幂阶型的分拆关系",
+          "value": "这一定式固定了两色问题中的超限序数幂，以及幂的指数和目标阶型中的序数加法。"
+        }
+      }
+    }
+  }
 }
